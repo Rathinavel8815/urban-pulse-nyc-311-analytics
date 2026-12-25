@@ -1,0 +1,21 @@
+Field_Name,Field_Origin,Meaning,Data_Type,Missing_Count,Missing_Percentage,Transformation,Analytical_Use
+unique_key,Source,Unique identifier for each service request,Int64,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+created_date,Source,Date and time when request was created,datetime64[us],0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+agency,Source,Code of the department handling the request,str,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+agency_name,Source,Full name of the responsible agency,str,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+complaint_type,Source,Category of citizen complaint,str,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+descriptor,Source,Detailed description of complaint,str,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+location_type,Source,Type of location related to the complaint,str,6478,6.48,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+incident_zip,Source,ZIP code of the incident location,str,840,0.84,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+borough,Source,NYC borough where the request was reported,str,0,0.0,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+status,Source,Recorded status of the service request,str,91,0.09,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+latitude,Source,Geographical latitude of the incident,float64,1454,1.45,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+longitude,Source,Geographical longitude of the incident,float64,6363,6.36,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+closed_date,Source,Recorded date and time when request was closed,datetime64[us],31166,31.17,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+due_date,Source,Recorded due date of the service request,datetime64[us],99656,99.66,Source field; parsing or standardization where applicable,Used for NYC 311 service request analysis
+resolution_hours,Derived,Elapsed hours between creation and closure,float64,31216,31.22,Calculated or derived field,Used for NYC 311 service request analysis
+created_year,Derived,Year when request was created,int32,0,0.0,Calculated or derived field,Used for NYC 311 service request analysis
+created_month,Derived,Month when request was created,int32,0,0.0,Calculated or derived field,Used for NYC 311 service request analysis
+created_weekday,Derived,Weekday when request was created,str,0,0.0,Calculated or derived field,Used for NYC 311 service request analysis
+created_hour,Derived,Hour when request was created,int32,0,0.0,Calculated or derived field,Used for NYC 311 service request analysis
+is_closed,Derived,True when a closure date is recorded,bool,0,0.0,Calculated or derived field,Used for NYC 311 service request analysis

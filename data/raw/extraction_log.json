@@ -1,0 +1,26 @@
+{
+    "project": "Urban Pulse",
+    "dataset": "NYC 311 Service Requests",
+    "dataset_id": "erm2-nwe9",
+    "api_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json",
+    "extraction_date": "2026-12-20T20:14:02.736670",
+    "target_records": 100000,
+    "actual_records": 100000,
+    "selected_columns": [
+        "unique_key",
+        "created_date",
+        "closed_date",
+        "due_date",
+        "agency",
+        "agency_name",
+        "complaint_type",
+        "descriptor",
+        "location_type",
+        "incident_zip",
+        "borough",
+        "status",
+        "latitude",
+        "longitude"
+    ],
+    "csv_file": "data/raw/nyc311_raw.csv"
+}

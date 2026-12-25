@@ -1,0 +1,9 @@
+Metric,Value
+Total Rows,100000
+Total Columns,20
+Duplicate Rows,0
+Duplicate Unique IDs,0
+Invalid ZIP Records,5000
+Invalid Borough Records,5103
+Invalid Coordinates,4909
+Negative Resolution Hours,0
